@@ -1,0 +1,16 @@
+<span>
+    <p>Demo model</p>
+</span>
+<ul>
+    {% for demo_mo in demo_model %}
+        <li>
+            {{ demo_mo.name }} - {{ demo_mo.is_visible }}
+        </li>
+    {% endfor %}
+</ul>
+{#`templates/` — логіка представлення. Тільки відображення, ніякої бізнес-логіки.#}
+{#demo_mo — один об'єкт з колекції ✓#}
+{#demo_mo.name — поле конкретного об'єкта ✓#}
+{#demo_mo.is_visible — правильна назва поля ✓#}
+{##}
+{#{{ demo_mo.is_visible }} виведе True або False. #}
