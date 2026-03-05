@@ -89,3 +89,14 @@ Thumbs.db
 *.zip
 *.tar
 *.gz
+# Django
+db.sqlite3
+media/
+staticfiles/
+
+# Environment variables
+.env
+.env.*
+
+# Django migrations cache
+*.pyc
